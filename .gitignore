@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.local
+*.sqlite*
+*.db
+data/runtime/
+data/uploads/

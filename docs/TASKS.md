@@ -1,19 +1,19 @@
 # NETFLOW implementation checklist
 
-Each item states its prerequisite and the evidence needed to check it off. Phase 1 is the only completed planning phase. Application acceptance checks are future work.
+Each item states its prerequisite and the evidence needed to check it off. Phases 1 and 2 are complete. The [setup and verification record](../README.md) covers the frontend foundation. Later milestones remain open.
 
 ## Phase 1 · Requirements and architecture
 
 - [x] P1.1 · Inventory inputs. No prerequisite. Read v2 and review 10 HTML screens, 7 screenshots and 5 design documents. Evidence is the per-screen and per-spec [review](DESIGN_REVIEW.md).
 - [x] P1.2 · Specify the application. Depends on P1.1. Deliver AGENTS.md and eight planning documents covering FR-01–14, all four modes, ten routes, schema, API and verification.
-- [ ] G2 · Owner approval. Depends on P1.2. An explicit instruction to begin Phase 2 is recorded before initialization.
+- [x] G2 · Owner approval. Depends on P1.2. An explicit instruction to begin Phase 2 is recorded before initialization.
 
 ## Phase 2 · Initialization and frontend foundation
 
-- [ ] P2.1 · Establish local toolchain. Depends on G2. Pin Node and Python 3.11+ compatible dependencies, provide lockfiles, ignore runtime files and document loopback startup on Apple Silicon.
-- [ ] P2.2 · Build visual foundations. Depends on P2.1. Tailwind theme, shadcn/ui primitives, local Inter, logo, Lucide icons, tabular figures and numeric formatting match the approved tokens with network access disabled at runtime.
-- [ ] P2.3 · Build shell and routes. Depends on P2.2. All ten routes resolve through one grouped sidebar and source header. Narrow screens have accessible navigation and table overflow.
-- [ ] P2.4 · Define typed state. Depends on P2.3. Unit tests cover mode badges, capability reasons, filter serialization, reset on source change and cancellation of obsolete requests.
+- [x] P2.1 · Establish local toolchain. Depends on G2. Pin Node and Python 3.11+ compatible dependencies, provide lockfiles, ignore runtime files and document loopback startup on Apple Silicon.
+- [x] P2.2 · Build visual foundations. Depends on P2.1. Tailwind theme, shadcn/ui primitives, local Inter, logo, Lucide icons, tabular figures and numeric formatting match the approved tokens with network access disabled at runtime.
+- [x] P2.3 · Build shell and routes. Depends on P2.2. All ten routes resolve through one grouped sidebar and source header. Narrow screens have accessible navigation and table overflow.
+- [x] P2.4 · Define typed state. Depends on P2.3. Unit tests cover mode badges, capability reasons, filter serialization, reset on source change and cancellation of obsolete requests.
 
 ## Phase 3 · Backend foundation and database
 
