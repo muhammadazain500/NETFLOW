@@ -1,6 +1,8 @@
 # NETFLOW SQLite schema
 
-Proposed schema for one local workspace. SQLite is the durable source for normalized records, import outcomes and preferences. Real live data defaults to an in-memory store. Use the session tables for real aggregates only when the producer's permission explicitly covers local retention. Both stores expose the same aggregate model.
+Schema version 1 is implemented for one local workspace. SQLite is the durable source for normalized records, import outcomes and preferences. Real live data defaults to an in-memory store. Use the session tables for real aggregates only when the producer's permission explicitly covers local retention. Both stores expose the same aggregate model.
+
+The [initial migration](../backend/app/migrations/001_workspace.sql) is the executable schema. SQLite `user_version` tracks ordered migrations. Startup serializes upgrades in a write transaction, rolls back failed changes and refuses a newer unsupported schema. Interrupted jobs retain an error code. Interrupted sessions retain an end reason. Expired retained sessions are purged at startup, on session access and every 60 seconds while the service runs.
 
 ## Relationships and keys
 

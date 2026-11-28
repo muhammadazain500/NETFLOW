@@ -2,6 +2,12 @@
 
 Proposed base path is `/api`. One local workspace supplies all resources. JSON timestamps use ISO 8601 UTC and include an offset on input. IDs are opaque strings except record IDs and IP protocol numbers. Report bytes as integers and rates as bit/s. Limit accepted totals to JavaScript's safe integer range across a dataset or session so stored and displayed counters agree. Format units at the presentation boundary.
 
+## Phase 3 implementation
+
+The running service exposes health, preference read/patch/reset, dataset and import lists/details, session listing and terminal session/dataset deletion. See the [run instructions](../README.md). Later-phase routes below are design contracts. The frontend on Vercel is static.
+
+The preference response includes `effective_retention_days`, currently zero because the service has no approved live adapter. Dataset detail includes `can_delete`, evaluated again inside the deletion transaction. The dataset and session DELETE calls are explicit removal commands. The later UI confirms the user's choice before sending one. Successful deletions return 204 with an empty body.
+
 ## Common query and response contracts
 
 Dataset analytics require `dataset_id`. Optional `from` inclusive and `to` exclusive filter record start time. Validate `from < to` when both are set. Optional `protocol` is an integer 0–255. Canonicalize `src_ip`, `dst_ip` and `host` as IPv4/IPv6, with host matching either side. Combine conditions with AND. Unsupported fields or malformed values return 422. Optional `replay_id` and `snapshot` must appear together and belong to that dataset. A replay snapshot freezes virtual time and visible prefix at the same revision for every query.

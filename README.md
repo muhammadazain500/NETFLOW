@@ -1,6 +1,6 @@
 # NETFLOW
 
-NETFLOW is a local Computer Networks lab dashboard. Phase 2 provides the shared frontend shell, ten navigable routes and a three-record synthetic sample. The Overview preview displays the sample's verified totals and Flow Explorer shows its records. The other analytical pages identify the services they will need. Import, persistent settings, replay, reporting and approved live telemetry belong to later phases.
+NETFLOW is a local Computer Networks lab dashboard. The frontend provides ten navigable routes and a three-record synthetic sample. The local FastAPI service stores workspace preferences and manages dataset, import and session history in SQLite. The Overview preview displays the sample's verified totals and Flow Explorer shows its records. The other analytical pages identify the services they will need. The Settings screen currently displays defaults. Its API integration, file import, replay, reporting and live-source integration belong to later phases.
 
 ## Run on Apple Silicon
 
@@ -16,17 +16,35 @@ Open [the local dashboard](http://127.0.0.1:5173). Both development and producti
 
 Choose **Select source → Lab sample**. The sample spans ten seconds and contains 2,000 bytes, 4 packets and 3 observed endpoints. Open **Full range**, set IP protocol to **17**, then open **Flow Explorer**. The filter follows the route and survives a refresh. The table shows one UDP record of 500 bytes. The preview provides aggregate fixtures for the full sample only. A filtered view withholds those totals until the analytics service is available.
 
-## Reproduce the Python environment
+## Run the local API
 
-Phase 2 pins the future backend and testing dependencies. On Apple Silicon, use Python 3.11–3.14 and uv (verified with 0.13.10). From the repository root:
+In a second terminal, use Python 3.11–3.14 with SQLite 3.38+ and uv (verified with 0.13.10). From the repository root:
 
 ```sh
 cd backend
 uv sync --locked
-uv run --locked python -c "import fastapi, numpy, pandas, pydantic, scapy, uvicorn, websockets"
+uv run --locked python -m app
 ```
 
-This creates a project-local environment. The FastAPI service and SQLite schema are scheduled for Phase 3.
+Startup applies ordered migrations to `data/runtime/netflow.sqlite3` and recovers interrupted jobs. Set `NETFLOW_DATABASE` in the process environment to use a different local file. Keep a single service worker per database. A new workspace starts empty with UTC, SI units, a two-second refresh preference and zero live retention.
+
+[Local API health](http://127.0.0.1:8000/api/health) returns `{"status":"ok","database":"ready"}` when storage is ready. The local Vite dev server also proxies `/api` to this service. Vercel serves the Phase 2 static frontend. The database stays on the computer running the backend.
+
+| Available in Phase 3 | Calls under `/api` |
+|---|---|
+| Read, change or reset preferences | GET or PATCH `/preferences`, POST `/preferences/reset` |
+| List and inspect dataset and import history | GET `/datasets`, `/datasets/{id}`, `/imports`, `/imports/{id}` |
+| List sessions or remove a resource | GET `/sessions`, DELETE `/sessions/{id}` or `/datasets/{id}` |
+
+For example, PATCH a preference with `curl -X PATCH http://127.0.0.1:8000/api/preferences -H 'Content-Type: application/json' -d '{"timezone":"Asia/Karachi"}'`. It persists across restarts. Setting a retention preference cannot authorize collecting or saving real traffic.
+
+### Phase 3 verification record
+
+On 28 November 2026, macOS arm64, Python 3.14.8 and SQLite 3.50.4:
+
+- From `backend/`, `uv run --locked python -m pytest -q` passed all 20 backend tests. The suite uses temporary SQLite files and synthetic records to check upgrades and rollback, constraints, restart recovery, preference validation and persistence, deletion guards, retention deadlines, idle cleanup and local access.
+- The running API and the Vite proxy both returned a ready database. The backend listener bound to `127.0.0.1:8000`.
+- From `frontend/`, `npm test` passed 7 tests, `npm run build` succeeded, and `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e` passed all 6 desktop and narrow-screen checks.
 
 ## Build and verify
 

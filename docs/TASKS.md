@@ -1,6 +1,6 @@
 # NETFLOW implementation checklist
 
-Each item states its prerequisite and the evidence needed to check it off. Phases 1 and 2 are complete. The [setup and verification record](../README.md) covers the frontend foundation. Later milestones remain open.
+Each item states its prerequisite and the evidence needed to check it off. Phases 1 through 3 are complete. The [setup and verification record](../README.md) covers the frontend shell, local API and SQLite foundation. Later milestones remain open.
 
 ## Phase 1 · Requirements and architecture
 
@@ -17,9 +17,9 @@ Each item states its prerequisite and the evidence needed to check it off. Phase
 
 ## Phase 3 · Backend foundation and database
 
-- [ ] P3.1 · Create local FastAPI service. Depends on P2.1. Health, Pydantic validation, trusted hosts/origins, sanitized errors and local startup work without elevation.
-- [ ] P3.2 · Add SQLite migrations. Depends on P3.1. New and existing databases can start. Foreign keys, indexes, uniqueness and transactional rollback are exercised.
-- [ ] P3.3 · Add preferences and lifecycle operations. Depends on P3.2. Persistence/reset, history listing, active-use checks, confirmed deletion and expiry have integration coverage.
+- [x] P3.1 · Create local FastAPI service. Depends on P2.1. Health, Pydantic validation, trusted hosts/origins, sanitized errors and local startup work without elevation.
+- [x] P3.2 · Add SQLite migrations. Depends on P3.1. New and existing databases can start. Foreign keys, indexes, uniqueness and transactional rollback are exercised.
+- [x] P3.3 · Add preferences and lifecycle operations. Depends on P3.2. Persistence/reset, history listing, active-use checks, confirmed deletion and expiry have integration coverage.
 
 ## Phase 4 · Offline processing and analytics
 
