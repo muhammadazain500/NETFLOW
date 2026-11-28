@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;font-family:'Inter',sans-serif;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed": "#c9e7f7", "surface-tint": "#466270", "canvas-bg": "#FFFFFF", "inverse-on-surface": "#f1f0f1", "proto-icmp-text": "#805C2E", "primary-container": "#032430", "on-surface-variant": "#42484b", "surface-variant": "#e3e2e3", "status-error": "#DC2626", "on-secondary-fixed": "#1d1b17", "outline": "#72787b", "primary-fixed-dim": "#adcbdb", "proto-other": "#A49C94", "tertiary-fixed": "#ffdcc2", "surface": "#faf9fa", "on-secondary-fixed-variant": "#494742", "proto-udp": "#91B3A5", "surface-container-lowest": "#ffffff", "on-tertiary-fixed-variant": "#5f4026", "on-primary-fixed": "#001f2a", "on-primary-container": "#6f8c9b", "on-tertiary-container": "#a78162", "proto-tcp-bg": "#DCE8E8", "secondary-container": "#e7e2db", "surface-dim": "#dadadb", "on-error": "#ffffff", "proto-icmp-bg": "#F5EBDD", "status-paused": "#64748B", "on-secondary": "#ffffff", "primary-hover": "#16414B", "proto-app": "#A08BAF", "surface-container-high": "#e9e8e9", "on-secondary-container": "#67645f", "primary": "#000b12", "proto-tcp-text": "#245A5D", "on-surface": "#1a1c1d", "proto-tcp": "#367C80", "status-active": "#16A34A", "hover-bg": "#F5F2ED", "proto-udp-text": "#365B48", "on-error-container": "#93000a", "on-primary-fixed-variant": "#2e4a58", "surface-container": "#eeedee", "on-tertiary": "#ffffff", "outline-variant": "#c2c7cb", "error-container": "#ffdad6", "inverse-primary": "#adcbdb", "background": "#faf9fa", "secondary-fixed": "#e7e2db", "proto-udp-bg": "#E4EDE6", "surface-container-low": "#f4f3f4", "status-warning": "#D97706", "surface-container-highest": "#e3e2e3", "on-background": "#1a1c1d", "error": "#ba1a1a", "proto-icmp": "#C6A578", "on-primary": "#ffffff", "border-subtle": "#E5E0DA", "tertiary": "#140600", "secondary-fixed-dim": "#cac6bf", "sidebar-bg": "#FAF9F7", "secondary": "#615e59", "on-tertiary-fixed": "#2d1602", "inverse-surface": "#2f3031", "tertiary-fixed-dim": "#eabe9c", "surface-bright": "#faf9fa", "tertiary-container": "#331b05" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2rem", "gutter": "1rem", "margin": "1.5rem", "space-base": "1rem", "space-sm": "0.5rem", "space-2xs": "0.125rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "0.75rem", "margin-mobile": "1rem", "gutter-dense": "0.5rem" }, "fontFamily": { "headline-sm": ["Inter"], "label-nav": ["Inter"], "headline-md": ["Inter"], "caption": ["Inter"], "headline-hero": ["Inter"], "body-default": ["Inter"], "headline-lg": ["Inter"], "body-table": ["Inter"] }, "fontSize": { "headline-sm": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "label-nav": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-md": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-hero": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-default": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-table": ["13px", { "lineHeight": "18px", "fontWeight": "400" }] } } } };</script></head><body class="bg-canvas-bg font-body-default text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[240px] bg-sidebar-bg border-r border-border-subtle z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-16 px-space-md border-b border-border-subtle flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center text-canvas-bg shrink-0"><svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><rect height="6" rx="1" width="6" x="2" y="2"></rect><rect height="6" rx="1" width="6" x="16" y="2"></rect><rect height="6" rx="1" width="6" x="9" y="16"></rect><path d="M5 8v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"></path><path d="M12 13v3"></path></svg></div><div class="flex flex-col"><span class="font-headline-md text-headline-md font-semibold tracking-tight text-primary leading-none">NETFLOW</span><span class="font-caption text-caption text-secondary mt-space-2xs leading-none">Telemetry Platform</span></div></div><div class="px-space-sm py-space-md flex flex-col gap-space-md overflow-y-auto"><div class="flex flex-col gap-space-2xs"><div class="px-space-sm py-space-2xs font-caption text-caption font-semibold tracking-wider text-secondary uppercase">Monitoring</div><nav class="flex flex-col gap-space-2xs" data-active-classes="bg-secondary-container text-primary-container font-medium rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="overview-dashboard" href="#"><span class="material-symbols-outlined text-[18px]">grid_view</span><span>Overview Dashboard</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-space-xs transition-colors bg-secondary-container text-primary-container font-medium rounded-lg" data-path="live-monitoring" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sensors</span><span>Live Monitoring</span></div><span class="w-2 h-2 rounded-full bg-status-active animate-pulse shrink-0"></span></a></nav></div><div class="flex flex-col gap-space-2xs"><div class="px-space-sm py-space-2xs font-caption text-caption font-semibold tracking-wider text-secondary uppercase">Analytics</div><nav class="flex flex-col gap-space-2xs" data-active-classes="bg-secondary-container text-primary-container font-medium rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="traffic-analytics" href="#"><span class="material-symbols-outlined text-[18px]">trending_up</span><span>Traffic Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="host-analytics" href="#"><span class="material-symbols-outlined text-[18px]">dns</span><span>Host Analytics</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="protocol-analysis" href="#"><span class="material-symbols-outlined text-[18px]">pie_chart</span><span>Protocol Analysis</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="network-topology" href="#"><span class="material-symbols-outlined text-[18px]">hub</span><span>Network Topology</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="flow-explorer" href="#"><span class="material-symbols-outlined text-[18px]">filter_list</span><span>Flow Explorer</span></a></nav></div><div class="flex flex-col gap-space-2xs"><div class="px-space-sm py-space-2xs font-caption text-caption font-semibold tracking-wider text-secondary uppercase">Management</div><nav class="flex flex-col gap-space-2xs" data-active-classes="bg-secondary-container text-primary-container font-medium rounded-lg"><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="dataset-management" href="#"><span class="material-symbols-outlined text-[18px]">database</span><span>Dataset Management</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="reports-and-export" href="#"><span class="material-symbols-outlined text-[18px]">description</span><span>Reports &amp; Export</span></a><a class="flex items-center gap-space-sm px-space-sm py-space-xs rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">settings</span><span>Settings</span></a></nav></div></div></div><div class="p-space-sm border-t border-border-subtle bg-sidebar-bg flex flex-col gap-space-xs"><div class="p-space-sm rounded-lg bg-canvas-bg border border-border-subtle flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-caption text-caption font-semibold text-primary flex items-center gap-space-2xs"><span class="material-symbols-outlined text-status-active text-[15px]">verified</span>Academic Lab</span><span class="font-caption text-caption px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-fixed text-[10px] uppercase font-semibold">SQLite</span></div><span class="font-caption text-caption text-secondary">Computer Networks Lab</span></div></div></aside><div class="pl-[240px]"><header class="fixed top-0 left-[240px] right-0 h-16 bg-canvas-bg border-b border-border-subtle z-40 flex items-center justify-between px-space-md"><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs font-caption text-caption text-secondary"><span class="font-medium text-primary">NETFLOW</span><span>/</span><span>Lab Session</span></div><div class="relative flex items-center"><button class="flex items-center gap-space-xs bg-sidebar-bg border border-border-subtle px-space-sm py-1.5 rounded-lg text-primary hover:bg-hover-bg transition-colors font-body-default text-body-default" type="button"><span class="w-2 h-2 rounded-full bg-status-active"></span><span class="font-medium text-headline-sm">Authorized Lab Interface 01 (Academic Scope)</span><span class="material-symbols-outlined text-[18px] text-secondary">expand_more</span></button></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-secondary-container text-on-secondary-fixed font-caption text-caption font-medium border border-border-subtle"><span class="w-1.5 h-1.5 rounded-full bg-status-active animate-ping"></span><span>Prototype Preview · Illustrative Telemetry</span></div><div class="flex items-center rounded-lg border border-border-subtle bg-sidebar-bg p-space-2xs"><button class="flex items-center justify-center p-1 rounded-md text-secondary hover:text-primary hover:bg-hover-bg transition-colors" title="Pause telemetry capture" type="button"><span class="material-symbols-outlined text-[18px]">pause</span></button></div><div class="hidden lg:flex items-center rounded-lg border border-border-subtle bg-sidebar-bg p-0.5 text-secondary font-caption text-caption"><button class="px-space-xs py-1 rounded-md bg-canvas-bg text-primary font-medium shadow-sm" type="button">Live 30s</button><button class="px-space-xs py-1 rounded-md hover:text-primary transition-colors" type="button">1m</button><button class="px-space-xs py-1 rounded-md hover:text-primary transition-colors" type="button">5m</button><button class="px-space-xs py-1 rounded-md hover:text-primary transition-colors" type="button">15m</button><button class="px-space-xs py-1 rounded-md hover:text-primary transition-colors" type="button">1h</button></div><div class="hidden sm:flex items-center font-caption text-caption text-secondary tabular-nums"><span class="material-symbols-outlined text-[15px] mr-space-2xs text-secondary">update</span><span>Updated 0.8s ago</span></div><div class="hidden 2xl:flex items-center gap-space-xs px-space-sm py-1 rounded-md bg-sidebar-bg border border-border-subtle font-caption text-caption text-secondary"><span class="material-symbols-outlined text-[15px] text-secondary">security</span><span>Academic Telemetry (No Payload/DPI)</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="w-full min-h-screen pt-16 bg-canvas-bg p-space-xl tabular-nums"><div class="flex flex-col w-full">
+<!-- Header Section -->
+<div class="flex flex-col xl:flex-row xl:items-center xl:justify-between pb-space-lg gap-space-md"><div class="flex flex-col"><div class="flex items-center gap-space-xs flex-wrap"><span class="font-caption text-caption uppercase tracking-wider text-secondary">Academic Interface Telemetry</span><span class="text-secondary font-caption text-caption">/</span><span class="font-caption text-caption text-proto-tcp-text font-medium">Session ID: LAB-INT01-TELEMETRY</span><span class="px-2 py-0.5 rounded-full bg-secondary-container text-secondary text-[11px] font-medium border border-border-subtle">Prototype Preview · Illustrative Telemetry</span></div><h1 class="font-headline-lg text-headline-lg font-semibold text-primary tracking-tight mt-0.5">Live Telemetry &amp; Aggregate Monitoring</h1><p class="font-body-default text-body-default text-secondary mt-1">Real-time socket aggregation and aggregate interface telemetry for Authorized Lab Interface 01. Academic authorization scope only.</p></div><div class="flex items-center gap-space-sm shrink-0 flex-wrap"><button class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-canvas-bg border border-border-subtle text-primary hover:bg-hover-bg transition-colors shadow-sm font-label-nav text-label-nav" id="start-session-btn" type="button"><span class="material-symbols-outlined text-[18px] text-status-active">play_circle</span><span>Start Session</span></button><button class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-canvas-bg border border-border-subtle text-primary hover:bg-hover-bg transition-colors shadow-sm font-label-nav text-label-nav" id="toggle-display-btn" type="button"><span class="material-symbols-outlined text-[18px]" id="pause-icon">pause</span><span id="pause-text">Pause Display</span></button><button class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-canvas-bg border border-border-subtle text-status-error hover:bg-hover-bg transition-colors shadow-sm font-label-nav text-label-nav" id="stop-session-btn" type="button"><span class="material-symbols-outlined text-[18px]">stop_circle</span><span>Stop Session</span></button><button class="px-space-md py-2 rounded-lg text-secondary hover:text-primary hover:bg-hover-bg transition-colors font-label-nav text-label-nav" id="clear-buffer-btn" type="button">Clear Buffer</button><button class="flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-primary-container text-on-primary hover:bg-primary-hover transition-colors shadow-sm font-label-nav text-label-nav" type="button"><span class="material-symbols-outlined text-[18px]">summarize</span><span>Session Summary</span></button></div></div>
+<!-- Session Status Banner Card -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 mb-space-lg shadow-sm"><div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md"><div class="flex flex-wrap items-center gap-x-space-lg gap-y-space-xs"><div class="flex items-center gap-space-xs bg-proto-udp-bg px-2.5 py-1 rounded-full border border-border-subtle"><span class="w-2.5 h-2.5 rounded-full bg-status-active animate-pulse"></span><span class="font-caption text-caption font-semibold text-proto-udp-text uppercase tracking-wider">Active Monitoring</span></div><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Authorized Source</span><span class="font-headline-sm text-headline-sm font-semibold text-primary">Authorized Lab Interface 01</span></div><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Session Started</span><span class="font-body-default text-body-default tabular-nums text-primary font-medium">14:10:00 UTC</span></div><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Session Duration</span><span class="font-body-default text-body-default tabular-nums font-semibold text-primary" id="elapsed-counter">Elapsed: 00:42:23</span></div><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Last Update</span><span class="font-caption text-caption tabular-nums text-on-surface-variant font-medium">Last sample ingested: 14:52:30 UTC (420ms ago)</span></div></div><div class="flex flex-wrap items-center gap-space-lg"><div class="flex items-center gap-space-md border-t lg:border-t-0 lg:border-l border-border-subtle pt-space-xs lg:pt-0 lg:pl-space-md"><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Sampling Window</span><span class="font-headline-sm text-headline-sm font-semibold text-primary">1,000ms window</span></div><div class="flex flex-col"><span class="font-caption text-caption text-secondary">Active Stream State</span><span class="font-headline-sm text-headline-sm font-semibold text-status-active tabular-nums">Nominal (Live)</span></div></div><div class="flex items-center bg-sidebar-bg p-1 rounded-lg border border-border-subtle gap-1"><span class="px-2.5 py-1 rounded-md bg-canvas-bg text-primary-container font-caption text-caption font-semibold shadow-xs flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-status-active"></span>Active Monitoring</span><button class="px-2 py-1 rounded-md text-secondary hover:text-primary transition-colors font-caption text-caption" type="button">Display Paused</button><button class="px-2 py-1 rounded-md text-secondary hover:text-primary transition-colors font-caption text-caption" type="button">Session Completed</button><button class="px-2 py-1 rounded-md text-secondary hover:text-primary transition-colors font-caption text-caption" type="button">Disconnected</button></div></div></div></div>
+<!-- Six Real-Time KPI Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 gap-4 mb-space-lg">
+<!-- Card 1 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption font-medium text-secondary">Total Observed Packets</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</div>
+</div>
+<div class="mt-3">
+<div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">18,492,104</div>
+<div class="flex items-center gap-1 font-caption text-caption text-status-active mt-1">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+<span class="font-medium">+4,280/s</span>
+<span class="text-secondary ml-1">continuous</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption font-medium text-secondary">Current Throughput</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">speed</span>
+</div>
+</div>
+<div class="mt-3">
+<div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">84.6 <span class="text-headline-md font-normal text-secondary">Mbps</span></div>
+<div class="flex items-center font-caption text-caption text-secondary mt-1">
+<span class="text-primary font-medium">Peak: 142.1 Mbps</span>
+<span class="mx-1">·</span>
+<span>Rolling 1s</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow"><div class="flex items-center justify-between"><span class="font-caption text-caption font-medium text-secondary">Aggregate Traffic Volume</span><div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container"><span class="material-symbols-outlined text-[18px]">data_usage</span></div></div><div class="mt-3"><div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">14.82 <span class="text-headline-md font-normal text-secondary">GB</span></div><div class="font-caption text-caption text-secondary mt-1 truncate">Header Byte Counts: <span class="text-primary font-medium">9.1 GB</span> Ingress · <span class="text-primary font-medium">5.7 GB</span> Egress</div></div></div>
+<!-- Card 4 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption font-medium text-secondary">Packets Per Second</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">pulse_alert</span>
+</div>
+</div>
+<div class="mt-3">
+<div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">6,420 <span class="text-headline-md font-normal text-secondary">pps</span></div>
+<div class="font-caption text-caption text-secondary mt-1">
+          Window: <span class="text-primary font-medium">1-sec rolling</span>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption font-medium text-secondary">Observed Active Hosts</span>
+<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">devices</span>
+</div>
+</div>
+<div class="mt-3">
+<div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">142</div>
+<div class="font-caption text-caption text-secondary mt-1 truncate">
+<span class="text-primary font-medium">88</span> internal · <span class="text-primary font-medium">54</span> external
+        </div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-5 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow"><div class="flex items-center justify-between"><span class="font-caption text-caption font-medium text-secondary">Observed Protocols</span><div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-primary-container"><span class="material-symbols-outlined text-[18px]">schema</span></div></div><div class="mt-3"><div class="font-headline-hero text-headline-hero font-semibold text-primary-container tabular-nums">5 <span class="text-headline-md font-normal text-secondary">active</span></div><div class="font-caption text-caption text-secondary mt-1 truncate">TCP, UDP, ICMP, ARP, IGMP</div></div></div>
+</div>
+<!-- Real-Time Traffic Throughput Area Chart -->
+<div class="bg-canvas-bg border border-border-subtle rounded-lg p-6 mb-space-lg shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between pb-4 border-b border-border-subtle gap-4">
+<div class="flex flex-col sm:flex-row sm:items-center gap-space-lg">
+<div>
+<h2 class="font-headline-md text-headline-md font-semibold text-primary">Throughput Over Time (Rolling Window)</h2>
+<span class="font-caption text-caption text-secondary">Dynamic aggregate network bandwidth sampled at Authorized Lab Interface 01</span>
+</div>
+<div class="flex items-center gap-space-md pt-1">
+<div class="flex items-center gap-1.5 font-caption text-caption">
+<span class="w-3 h-3 rounded-sm bg-proto-tcp inline-block"></span>
+<span class="font-medium text-primary">Incoming Bitrate (Ingress)</span>
+</div>
+<div class="flex items-center gap-1.5 font-caption text-caption">
+<span class="w-3 h-3 rounded-sm bg-proto-udp inline-block"></span>
+<span class="font-medium text-primary">Outgoing Bitrate (Egress)</span>
+</div>
+</div>
+</div>
+<!-- Resolution & Window Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center rounded-lg border border-border-subtle bg-sidebar-bg p-0.5 text-secondary font-caption text-caption">
+<button class="px-2.5 py-1 rounded-md hover:text-primary transition-colors" type="button">30s</button>
+<button class="px-2.5 py-1 rounded-md bg-canvas-bg text-primary font-medium shadow-xs" type="button">1m</button>
+<button class="px-2.5 py-1 rounded-md hover:text-primary transition-colors" type="button">5m</button>
+<button class="px-2.5 py-1 rounded-md hover:text-primary transition-colors" type="button">15m</button>
+<button class="px-2.5 py-1 rounded-md hover:text-primary transition-colors" type="button">30m</button>
+</div>
+<span class="font-caption text-caption text-secondary border-l border-border-subtle pl-space-sm">Dynamic aggregate network bandwidth sampled at Authorized Lab Interface 01</span>
+</div>
+</div>
+<!-- Chart Canvas Area -->
+<div class="relative w-full pt-6 pb-2">
+<!-- Peak Interactive Callout Marker -->
+<div class="absolute right-[28%] top-8 bg-primary-container text-on-primary px-3 py-1.5 rounded-lg shadow-md font-caption text-caption z-10 pointer-events-none flex flex-col gap-0.5 border border-primary-hover">
+<div class="font-semibold text-[11px] text-primary-fixed uppercase tracking-wider">14:52:14 UTC · Peak Window</div>
+<div class="tabular-nums flex items-center gap-2">
+<span class="text-proto-tcp-bg">Ingress: 52.4 Mbps</span>
+<span class="text-proto-udp-bg">Egress: 32.2 Mbps</span>
+</div>
+</div>
+<!-- SVG Chart -->
+<div class="w-full h-72">
+<svg class="w-full h-full overflow-visible" preserveAspectRatio="none" viewBox="0 0 1000 280">
+<defs>
+<linearGradient id="tcpGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#367C80" stop-opacity="0.32"></stop>
+<stop offset="100%" stop-color="#367C80" stop-opacity="0.01"></stop>
+</linearGradient>
+<linearGradient id="udpGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#91B3A5" stop-opacity="0.30"></stop>
+<stop offset="100%" stop-color="#91B3A5" stop-opacity="0.01"></stop>
+</linearGradient>
+</defs>
+<!-- Horizontal Grid Lines -->
+<line stroke="#E5E0DA" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="1000" y1="20" y2="20"></line>
+<line stroke="#E5E0DA" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="1000" y1="75" y2="75"></line>
+<line stroke="#E5E0DA" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="1000" y1="130" y2="130"></line>
+<line stroke="#E5E0DA" stroke-dasharray="3 3" stroke-width="1" x1="40" x2="1000" y1="185" y2="185"></line>
+<line stroke="#E5E0DA" stroke-width="1" x1="40" x2="1000" y1="240" y2="240"></line>
+<!-- Y-Axis Value Labels -->
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="32" y="24">100M</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="32" y="79">75M</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="32" y="134">50M</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="32" y="189">25M</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="32" y="244">0</text>
+<!-- UDP / Egress Path (Sage Green) -->
+<path d="M 40,225 
+                   C 100,210 140,218 200,195 
+                   C 260,172 310,210 370,180 
+                   C 430,150 490,165 550,140 
+                   C 610,115 670,150 720,118 
+                   C 760,95 810,130 870,125 
+                   C 920,120 960,105 1000,115 
+                   L 1000,240 L 40,240 Z" fill="url(#udpGrad)"></path>
+<path d="M 40,225 
+                   C 100,210 140,218 200,195 
+                   C 260,172 310,210 370,180 
+                   C 430,150 490,165 550,140 
+                   C 610,115 670,150 720,118 
+                   C 760,95 810,130 870,125 
+                   C 920,120 960,105 1000,115" fill="none" stroke="#91B3A5" stroke-linecap="round" stroke-width="2.2"></path>
+<!-- TCP / Ingress Path (Petrol Teal) -->
+<path d="M 40,200 
+                   C 90,180 150,195 210,160 
+                   C 270,125 320,145 380,110 
+                   C 440,75 500,130 560,90 
+                   C 620,50 670,85 720,55 
+                   C 770,25 820,70 880,45 
+                   C 930,25 970,60 1000,50 
+                   L 1000,240 L 40,240 Z" fill="url(#tcpGrad)"></path>
+<path d="M 40,200 
+                   C 90,180 150,195 210,160 
+                   C 270,125 320,145 380,110 
+                   C 440,75 500,130 560,90 
+                   C 620,50 670,85 720,55 
+                   C 770,25 820,70 880,45 
+                   C 930,25 970,60 1000,50" fill="none" stroke="#367C80" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Marker line for Peak Callout at x=720 -->
+<line opacity="0.6" stroke="#032430" stroke-dasharray="4 3" stroke-width="1.5" x1="720" x2="720" y1="20" y2="240"></line>
+<circle cx="720" cy="55" fill="#367C80" r="4.5" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="720" cy="118" fill="#91B3A5" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+<!-- Time Markers on X-Axis -->
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="start" x="40" y="262">14:51:30</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="middle" x="200" y="262">14:51:42</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="middle" x="360" y="262">14:51:54</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="middle" x="520" y="262">14:52:06</text>
+<text class="fill-[#032430] font-semibold text-[11px] font-mono" text-anchor="middle" x="720" y="262">14:52:14 (Peak)</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="middle" x="880" y="262">14:52:24</text>
+<text class="fill-[#72787b] text-[11px] font-mono" text-anchor="end" x="990" y="262">14:52:30 (Now)</text>
+</svg>
+</div>
+<!-- Live Stream Ticker Footer inside Chart -->
+<div class="flex items-center justify-between pt-4 mt-2 border-t border-border-subtle font-caption text-caption text-secondary"><div class="flex items-center gap-space-sm"><span class="flex items-center gap-1.5 text-status-active font-medium"><span class="w-1.5 h-1.5 rounded-full bg-status-active"></span>Streaming Realtime Feed</span><span>·</span><span>Sampling Interval: 1,000ms window</span><span>·</span><span>Ingress/Egress relative to authorized lab monitoring interface</span></div><div class="tabular-nums font-mono text-[11px] bg-sidebar-bg px-2.5 py-1 rounded border border-border-subtle text-primary">Buffer: 60/60 points · Telemetry Engine SVG Canvas</div></div>
+</div>
+</div>
+<!-- Middle Dual Column Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-space-lg">
+<!-- Left: Protocol Distribution (7 cols) -->
+<div class="lg:col-span-7 bg-canvas-bg border border-border-subtle rounded-lg p-6 shadow-sm flex flex-col justify-between"><div><div class="flex items-center justify-between pb-4 border-b border-border-subtle"><div><h3 class="font-headline-md text-headline-md font-semibold text-primary">Transport &amp; L4 Protocol Rate Distribution</h3><span class="font-caption text-caption text-secondary">L4 Transport protocols (TCP, UDP) &amp; Network Control layer classifications</span></div><span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-fixed text-caption font-semibold">L4 Transport &amp; Control</span></div><div class="grid grid-cols-1 md:grid-cols-12 gap-6 pt-5 items-center"><div class="md:col-span-5 flex flex-col items-center justify-center relative"><div class="w-48 h-48 relative flex items-center justify-center"><svg class="w-full h-full -rotate-90" viewBox="0 0 160 160"><circle cx="80" cy="80" fill="transparent" r="62" stroke="#FAF9F7" stroke-width="20"></circle><circle cx="80" cy="80" fill="transparent" r="62" stroke="#367C80" stroke-dasharray="289.4 389.5" stroke-dashoffset="0" stroke-width="20"></circle><circle cx="80" cy="80" fill="transparent" r="62" stroke="#91B3A5" stroke-dasharray="84.2 389.5" stroke-dashoffset="-289.4" stroke-width="20"></circle><circle cx="80" cy="80" fill="transparent" r="62" stroke="#C6A578" stroke-dasharray="12.1 389.5" stroke-dashoffset="-373.6" stroke-width="20"></circle><circle cx="80" cy="80" fill="transparent" r="62" stroke="#A49C94" stroke-dasharray="4.3 389.5" stroke-dashoffset="-385.7" stroke-width="20"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none"><span class="font-headline-hero text-[24px] font-semibold text-primary leading-tight tabular-nums">6.42k</span><span class="font-caption text-caption text-secondary uppercase tracking-wider font-semibold">pkts / sec</span></div></div><span class="font-caption text-caption text-secondary mt-2">Aggregate Protocol Mix</span></div><div class="md:col-span-7 overflow-x-auto"><table class="w-full text-left font-body-table text-body-table border-collapse"><thead><tr class="bg-secondary-container text-on-secondary-fixed text-[11px] font-semibold uppercase tracking-wider border-b border-border-subtle"><th class="py-2.5 px-3">Protocol Layer</th><th class="py-2.5 px-3 text-right">Throughput</th><th class="py-2.5 px-3 text-right">Rate (pps)</th><th class="py-2.5 px-3 text-right">Mix Share</th></tr></thead><tbody class="divide-y divide-border-subtle"><tr class="hover:bg-hover-bg transition-colors"><td class="py-2.5 px-3 flex items-center gap-2 font-medium"><span class="px-2 py-0.5 rounded-full text-caption font-semibold bg-proto-tcp-bg text-proto-tcp-text">TCP</span><span class="text-primary font-caption text-caption">L4 Transport (TCP)</span></td><td class="py-2.5 px-3 text-right font-medium text-primary tabular-nums">62.8 Mbps</td><td class="py-2.5 px-3 text-right text-secondary tabular-nums">4,760</td><td class="py-2.5 px-3 text-right font-semibold text-proto-tcp tabular-nums">74.2%</td></tr><tr class="hover:bg-hover-bg transition-colors"><td class="py-2.5 px-3 flex items-center gap-2 font-medium"><span class="px-2 py-0.5 rounded-full text-caption font-semibold bg-proto-udp-bg text-proto-udp-text">UDP</span><span class="text-primary font-caption text-caption">L4 Transport (UDP)</span></td><td class="py-2.5 px-3 text-right font-medium text-primary tabular-nums">18.3 Mbps</td><td class="py-2.5 px-3 text-right text-secondary tabular-nums">1,388</td><td class="py-2.5 px-3 text-right font-semibold text-proto-udp-text tabular-nums">21.6%</td></tr><tr class="hover:bg-hover-bg transition-colors"><td class="py-2.5 px-3 flex items-center gap-2 font-medium"><span class="px-2 py-0.5 rounded-full text-caption font-semibold bg-proto-icmp-bg text-proto-icmp-text">ICMP</span><span class="text-primary font-caption text-caption">Network Control (ICMP)</span></td><td class="py-2.5 px-3 text-right font-medium text-primary tabular-nums">2.6 Mbps</td><td class="py-2.5 px-3 text-right text-secondary tabular-nums">198</td><td class="py-2.5 px-3 text-right font-semibold text-proto-icmp-text tabular-nums">3.1%</td></tr><tr class="hover:bg-hover-bg transition-colors"><td class="py-2.5 px-3 flex items-center gap-2 font-medium"><span class="px-2 py-0.5 rounded-full text-caption font-semibold bg-secondary-fixed text-secondary">OTHER</span><span class="text-primary font-caption text-caption">Other Network Protocols (ARP, IGMP, OSPF)</span></td><td class="py-2.5 px-3 text-right font-medium text-primary tabular-nums">0.9 Mbps</td><td class="py-2.5 px-3 text-right text-secondary tabular-nums">74</td><td class="py-2.5 px-3 text-right font-semibold text-secondary tabular-nums">1.1%</td></tr></tbody></table></div></div></div><div class="mt-4 pt-3 border-t border-border-subtle flex items-center justify-between text-caption font-caption text-secondary"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-secondary">info</span>L3/L4 protocol breakdown measured via aggregated packet header analysis.</span><a class="text-primary font-medium hover:underline flex items-center gap-0.5" data-path="protocol-analysis" href="#">Deep Protocol Matrix<span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></div></div>
+<!-- Right: Top Active Host Sockets (5 cols) -->
+<div class="lg:col-span-5 bg-canvas-bg border border-border-subtle rounded-lg p-6 shadow-sm flex flex-col justify-between"><div><div class="flex items-center justify-between pb-4 border-b border-border-subtle"><div><h3 class="font-headline-md text-headline-md font-semibold text-primary">Top Active Host Sockets</h3><span class="font-caption text-caption text-secondary">Last 10-second high-volume active flows with inferred service labels</span></div><span class="font-caption text-caption font-mono text-secondary">top 5 of 312</span></div><div class="flex flex-col gap-3 pt-4"><div class="p-2.5 rounded-lg border border-border-subtle bg-sidebar-bg hover:bg-hover-bg transition-colors"><div class="flex items-center justify-between font-caption text-caption mb-1.5"><div class="flex items-center gap-1.5 font-mono text-primary font-medium"><span>192.168.10.45:5432</span><span class="text-secondary font-sans font-normal">↔</span><span>10.0.4.12:443</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-proto-tcp-bg text-proto-tcp-text">TCP</span></div><div class="w-full bg-border-subtle h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-proto-tcp h-full rounded-full" style="width: 82%;"></div></div><div class="flex items-center justify-between text-[11px] font-caption text-secondary"><span class="tabular-nums font-medium text-primary">18.4 Mbps</span><span class="tabular-nums">1,240 pkts/s · Inferred HTTPS (Port 443)</span></div></div><div class="p-2.5 rounded-lg border border-border-subtle bg-sidebar-bg hover:bg-hover-bg transition-colors"><div class="flex items-center justify-between font-caption text-caption mb-1.5"><div class="flex items-center gap-1.5 font-mono text-primary font-medium"><span>192.168.10.88:443</span><span class="text-secondary font-sans font-normal">↔</span><span>172.16.20.108:58210</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-proto-tcp-bg text-proto-tcp-text">TCP</span></div><div class="w-full bg-border-subtle h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-proto-tcp h-full rounded-full" style="width: 58%;"></div></div><div class="flex items-center justify-between text-[11px] font-caption text-secondary"><span class="tabular-nums font-medium text-primary">12.2 Mbps</span><span class="tabular-nums">890 pkts/s · Inferred HTTPS (Port 443)</span></div></div><div class="p-2.5 rounded-lg border border-border-subtle bg-sidebar-bg hover:bg-hover-bg transition-colors"><div class="flex items-center justify-between font-caption text-caption mb-1.5"><div class="flex items-center gap-1.5 font-mono text-primary font-medium"><span>10.0.12.89:53</span><span class="text-secondary font-sans font-normal">↔</span><span>192.168.1.105:58912</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-proto-udp-bg text-proto-udp-text">UDP</span></div><div class="w-full bg-border-subtle h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-proto-udp h-full rounded-full" style="width: 32%;"></div></div><div class="flex items-center justify-between text-[11px] font-caption text-secondary"><span class="tabular-nums font-medium text-primary">4.8 Mbps</span><span class="tabular-nums">420 pkts/s · Inferred DNS (Port 53)</span></div></div><div class="p-2.5 rounded-lg border border-border-subtle bg-sidebar-bg hover:bg-hover-bg transition-colors"><div class="flex items-center justify-between font-caption text-caption mb-1.5"><div class="flex items-center gap-1.5 font-mono text-primary font-medium truncate"><span>192.168.10.12:8080</span><span class="text-secondary font-sans font-normal">↔</span><span>104.21.48.192:443</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-proto-tcp-bg text-proto-tcp-text">TCP</span></div><div class="w-full bg-border-subtle h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-proto-tcp h-full rounded-full" style="width: 24%;"></div></div><div class="flex items-center justify-between text-[11px] font-caption text-secondary"><span class="tabular-nums font-medium text-primary">3.6 Mbps</span><span class="tabular-nums">280 pkts/s · Inferred HTTP Alternate (Port 8080)</span></div></div><div class="p-2.5 rounded-lg border border-border-subtle bg-sidebar-bg hover:bg-hover-bg transition-colors"><div class="flex items-center justify-between font-caption text-caption mb-1.5"><div class="flex items-center gap-1.5 font-mono text-primary font-medium"><span>172.16.20.108:0</span><span class="text-secondary font-sans font-normal">↔</span><span>10.0.4.12:0</span></div><span class="px-1.5 py-0.5 rounded text-[11px] font-semibold bg-proto-icmp-bg text-proto-icmp-text">ICMP</span></div><div class="w-full bg-border-subtle h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-proto-icmp h-full rounded-full" style="width: 12%;"></div></div><div class="flex items-center justify-between text-[11px] font-caption text-secondary"><span class="tabular-nums font-medium text-primary">1.1 Mbps</span><span class="tabular-nums">90 pkts/s · Network Control Echo (ICMP)</span></div></div></div></div><div class="mt-4 pt-3 border-t border-border-subtle flex items-center justify-between"><a class="font-caption text-caption text-primary font-medium hover:underline flex items-center gap-1" data-path="flow-explorer" href="#"><span>Open Full Flow Explorer</span><span class="material-symbols-outlined text-[14px]">open_in_new</span></a><a class="font-caption text-caption text-secondary hover:text-primary transition-colors" data-path="host-analytics" href="#">Host Analytics →</a></div></div>
+</div>
+<!-- Bottom Section: Session Aggregate Summary & Academic Authorization Notice -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Left: Session Cumulative Summary Box (Cols 8) -->
+<div class="lg:col-span-8 bg-canvas-bg border border-border-subtle rounded-lg p-5 shadow-sm flex flex-col justify-between"><div><div class="flex items-center justify-between pb-3 border-b border-border-subtle"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[20px]">analytics</span><h3 class="font-headline-md text-headline-md font-semibold text-primary">Session Cumulative Summary</h3></div><span class="font-caption text-caption text-secondary font-mono">Capture Mode: Ring Buffer #1</span></div><div class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4"><div class="p-3 bg-sidebar-bg rounded-lg border border-border-subtle"><span class="font-caption text-caption text-secondary block">Avg Throughput</span><span class="font-headline-lg text-headline-lg font-semibold text-primary tabular-nums mt-0.5 block">44.2 <span class="text-body-default font-normal text-secondary">Mbps</span></span><span class="font-caption text-caption text-secondary">Mean over 42m 23s</span></div><div class="p-3 bg-sidebar-bg rounded-lg border border-border-subtle"><span class="font-caption text-caption text-secondary block">Peak Burst Rate</span><span class="font-headline-lg text-headline-lg font-semibold text-primary tabular-nums mt-0.5 block">142.1 <span class="text-body-default font-normal text-secondary">Mbps</span></span><span class="font-caption text-caption text-secondary">At 14:28:10 UTC</span></div><div class="p-3 bg-sidebar-bg rounded-lg border border-border-subtle"><span class="font-caption text-caption text-secondary block">Total Ingress</span><span class="font-headline-lg text-headline-lg font-semibold text-proto-tcp tabular-nums mt-0.5 block">9.12 <span class="text-body-default font-normal text-secondary">GB</span></span><span class="font-caption text-caption text-secondary">61.5% of header volume</span></div><div class="p-3 bg-sidebar-bg rounded-lg border border-border-subtle"><span class="font-caption text-caption text-secondary block">Total Egress</span><span class="font-headline-lg text-headline-lg font-semibold text-proto-udp-text tabular-nums mt-0.5 block">5.70 <span class="text-body-default font-normal text-secondary">GB</span></span><span class="font-caption text-caption text-secondary">38.5% of header volume</span></div></div></div><div class="pt-3 border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-3"><span class="font-caption text-caption text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-status-active">check_circle</span>No telemetry buffer drops detected in SQLite persistent store.</span><button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-secondary-container text-primary font-medium hover:bg-border-subtle transition-colors text-label-nav" type="button"><span class="material-symbols-outlined text-[16px]">file_download</span><span>Export Aggregate Summary (.json / .csv)</span></button></div></div>
+<!-- Right: Academic Privacy & Safeguards Card (Cols 4) -->
+<div class="lg:col-span-4 bg-sidebar-bg border border-border-subtle rounded-lg p-5 shadow-sm flex flex-col justify-between"><div><div class="flex items-center gap-space-xs mb-2"><div class="w-8 h-8 rounded-lg bg-primary-container text-canvas-bg flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[18px]">verified_user</span></div><div><h4 class="font-headline-sm text-headline-sm font-semibold text-primary">Academic Environment Authorization Scope</h4><span class="font-caption text-caption text-secondary">Telemetry Boundary &amp; Access Controls</span></div></div><p class="font-caption text-caption text-secondary leading-relaxed mt-2">Monitoring is strictly limited to aggregate L3/L4 packet header counts on the authorized local lab interface. No packet payload inspection, credential decoding, or private message access is performed.</p><div class="mt-4 pt-3 border-t border-border-subtle flex flex-col gap-1.5"><div class="flex items-center justify-between font-caption text-caption"><span class="text-secondary">Monitored Scope:</span><span class="font-medium text-primary">Aggregate Headers Only</span></div><div class="flex items-center justify-between font-caption text-caption"><span class="text-secondary">Authorization Status:</span><span class="font-medium text-status-active flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-status-active"></span>Authorized Lab Interface 01</span></div><div class="flex items-center justify-between font-caption text-caption"><span class="text-secondary">Payload Access:</span><span class="font-medium text-primary">Strictly Disabled by Scope</span></div></div></div><div class="mt-4 pt-3 border-t border-border-subtle"><a class="font-caption text-caption text-proto-tcp-text hover:underline font-medium flex items-center gap-1" data-path="reports-and-export" href="#"><span>View Scope Verification &amp; Export Config</span><span class="material-symbols-outlined text-[14px]">arrow_forward</span></a></div></div>
+</div>
+<!-- Interactive Controls JavaScript -->
+<script>
+    (function() {
+      let isPaused = false;
+      const toggleBtn = document.getElementById('toggle-display-btn');
+      const pauseIcon = document.getElementById('pause-icon');
+      const pauseText = document.getElementById('pause-text');
+      const elapsedEl = document.getElementById('elapsed-counter');
+      const clearBtn = document.getElementById('clear-buffer-btn');
+
+      let seconds = 42 * 60 + 18;
+
+      setInterval(function() {
+        if (!isPaused) {
+          seconds++;
+          const h = String(Math.floor(seconds / 3600)).padStart(2, '0');
+          const m = String(Math.floor((seconds % 3600) / 60)).padStart(2, '0');
+          const s = String(seconds % 60).padStart(2, '0');
+          if (elapsedEl) {
+            elapsedEl.textContent = `${h}:${m}:${s}`;
+          }
+        }
+      }, 1000);
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function() {
+          isPaused = !isPaused;
+          if (isPaused) {
+            pauseIcon.textContent = 'play_arrow';
+            pauseText.textContent = 'Resume Display';
+            toggleBtn.classList.add('bg-hover-bg');
+          } else {
+            pauseIcon.textContent = 'pause';
+            pauseText.textContent = 'Pause Display';
+            toggleBtn.classList.remove('bg-hover-bg');
+          }
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function() {
+          const original = clearBtn.textContent;
+          clearBtn.textContent = 'Buffer Cleared';
+          setTimeout(function() {
+            clearBtn.textContent = original;
+          }, 1200);
+        });
+      }
+    })();
+  </script>
+</div></main></div>
+
+</body></html>

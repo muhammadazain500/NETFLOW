@@ -1,0 +1,38 @@
+# Stitch design review
+
+The export contains fifteen design folders. Ten supply HTML screens, seven of those include a screenshot, and five supply design specifications. The following decisions preserve the page compositions while aligning their controls and claims with the v2 requirements.
+
+## Design specifications
+
+| Folder and reference | Conflict or contribution | Decision |
+|---|---|---|
+| [academic_telemetry_interface](../stitch-designs/academic_telemetry_interface/DESIGN.md) | Provides the approved palette, four modes, grouped ten-screen shell and correct distinctions between transport, control and inferred services. Mentions telemetry from an interface and NetFlow/IPFIX | Use its visual tokens and navigation. v2 narrows live input to supplied aggregates and baseline NetFlow/IPFIX input to normalized CSV |
+| [warm_technical_minimal](../stitch-designs/warm_technical_minimal/DESIGN.md) | Compatible white/beige shell and four modes, but gives a literal lab interface and sample dates and uses a neutral replay color variant | Reuse spacing and header composition. Bind all labels to source metadata and use the primary status tokens |
+| [netflow_design_system](../stitch-designs/netflow_design_system/DESIGN.md) | Similar color/type choices but explicitly defines an offline-only product | Keep compatible geometry. Use the four-mode shell |
+| [obsidian_flow](../stitch-designs/obsidian_flow/DESIGN.md) | Near-black accent, charcoal TCP, nine destinations and an offline packet-inspection framing | Adopt the approved petrol and protocol tokens and the ten destinations |
+| [netflow_analytics](../stitch-designs/netflow_analytics/DESIGN.md) | Bright teal #0D9488, purple UDP, 256px sidebar and 8px primary buttons differ from the approved system | Use 240px shell, 6px controls and approved muted protocol colors |
+
+## Screen-by-screen decisions
+
+Source links identify the inspected HTML and every available screenshot. The three management screens have HTML as their visual baseline.
+
+| Screen and evidence | Preserve | Resolve before implementation |
+|---|---|---|
+| Overview Dashboard · [HTML](../stitch-designs/netflow_overview_dashboard/code.html) · [image](../stitch-designs/netflow_overview_dashboard/screen.png) | Six-card KPI row, timeline/donut pair, sender/receiver rankings, heatmap and recent rows | Replace fixed counts, sampling ratio, dates, hash and completion badges with actual scope. Label record count by grain. Use total rate until a direction basis exists. Title the donut “IP protocol share” and name its byte denominator |
+| Live Monitoring · [HTML](../stitch-designs/netflow_live_monitoring/code.html) · [image](../stitch-designs/netflow_live_monitoring/screen.png) | Grouped shell, session controls, status strip, rolling chart and cumulative summary | The illustrative timer, socket pairs, top hosts, preverified lab interface, clear-buffer success and zero-drop claim lack backing. Show approved source label, actual freshness and gaps. Replace socket panel with coverage and supported metrics. Separate pause display, stop viewing and end local collection |
+| Traffic Analytics · [HTML](../stitch-designs/netflow_traffic_analytics/code.html) · [image](../stitch-designs/netflow_traffic_analytics/screen.png) | Filter toolbar, KPI grouping, main chart and interval table | “Periodic Traffic Aggregation” appears twice in HTML and screenshot. Render it once. Use the recovered space for the required heatmap and packet-size view when supported. Remove fixed baseline, saturation and unlabeled direction assumptions |
+| Host Analytics · [HTML](../stitch-designs/netflow_host_analytics/code.html) · [image](../stitch-designs/netflow_host_analytics/screen.png) | Inventory beside selected-host detail, sent/received columns and peers | Replace invented DNS labels, roles, CDN identities and campus subnet classifications with observed addresses. A peer row drills into the same filtered records. Live windows have no host inventory |
+| Protocol Analysis · [HTML](../stitch-designs/netflow_protocol_analysis/code.html) · [image](../stitch-designs/netflow_protocol_analysis/screen.png) | KPI row, donut, destination-port ranking, stacked trend and detail table | Correct the “L4” umbrella for ICMP and remove the IPv4 “byte 6” claim. Group by normalized IP protocol number. TLS/HTTPS is a port-based hint. Keep port inference and protocol counts in distinct groups |
+| Network Topology · [HTML](../stitch-designs/netflow_network_topology/code.html) · [image](../stitch-designs/netflow_network_topology/screen.png) | Observed communication graph, node cap, legend, zoom/fit, inspector and flow drill-through | Replace fixed DNS/server identities, subnet scenery, graph coefficients and hardcoded zoom data with filtered nodes/edges. Use Inter throughout. Supply a keyboard-accessible table of the same directed edges, label weight and omitted nodes |
+| Flow Explorer · [HTML](../stitch-designs/netflow_flow_explorer/code.html) · [image](../stitch-designs/netflow_flow_explorer/screen.png) | Filter chips, dense table, pagination, detail panel and CSV action | “Bidirectional” conflicts with the directional five-tuple. Distinguish normalized records and grouped conversations. Remove hex payload copy, raw frame download, TLS version and FIN/ACK assertions. Display absent ports explicitly |
+| Dataset Management · [HTML](../stitch-designs/netflow_dataset_management/code.html) | Upload target, sample CSV, demo action, validation panel and dataset history | Replace 500 MB/512 MB copy, PCAPNG promise, browser WASM/IndexedDB and static hash with 25 MB/100,000 records, actual formats, backend progress and counts. Add saved summaries, explicit selection and confirmed delete |
+| Reports & Export · [HTML](../stitch-designs/netflow_reports/code.html) | Report parameters, A4 preview, labeled sections, CSV and print/PDF controls | Replace fixed digest, archive, accreditation preset, DNS lookups, payload traffic and security-signoff claims with the frozen filtered source and methodology. Hide sections lacking data and state why |
+| Settings · [HTML](../stitch-designs/netflow_settings/code.html) | Grouped form, units, timezone, save and reset | Replace LocalStorage success, IndexedDB quota, flow-cache tuning, D3 controls and offline release/license claims. Save real preferences in SQLite, add refresh/density/retention and show applicable limits |
+
+## Shared corrections and visual acceptance
+
+Nine legacy screens use “Offline Analyzer”, a flat nine-item sidebar and the same historic filename in their headers. The Live screen has the ten-item grouped navigation and an illustrative source. Build one sidebar and one responsive context header from the approved spec. Use one local mark and a bundled Inter font, with Lucide icons in place of remote Material Symbols. The ten HTML files refer to remote font and Tailwind resources. All runtime assets must work locally.
+
+Use a single conditional mode/status badge on cards, selectors and reports. Dates, record counts and verified-looking indicators must come from the selected source. Relabel any volume in GB as volume and reserve throughput labels for rates. Avoid private/public address alone as evidence of local network direction. Export menus must list the outputs the backend actually supports.
+
+In Phase 5 compare route screenshots with the linked references using the same viewport, masking dynamic text only for layout comparisons. Inspect shell width, card order, type scale, chart/table placement, state labels and focus access. For HTML-only screens use their actual section order and proportions. Record deliberate differences from this table when reviewing the running application.

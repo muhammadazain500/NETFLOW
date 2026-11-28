@@ -1,0 +1,349 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 20;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-secondary-fixed":"#191c1d","secondary-fixed-dim":"#c5c7c8","on-surface-variant":"#444748","on-primary-fixed-variant":"#474746","secondary":"#5c5f60","on-tertiary-fixed":"#1c1b1a","chart-udp":"#6f927b","chart-icmp":"#b89b69","surface-container-highest":"#e5e2e1","outline":"#747878","surface-container-low":"#f7f3f2","secondary-container":"#e1e3e4","on-primary-container":"#858383","on-background":"#1c1b1b","on-secondary":"#ffffff","surface-variant":"#e5e2e1","surface-container-high":"#ebe7e6","tertiary-fixed-dim":"#cac6c4","on-secondary-fixed-variant":"#454748","on-error":"#ffffff","primary-container":"#1c1b1b","on-primary-fixed":"#1c1b1b","tertiary-container":"#1c1b1a","surface":"#fdf8f8","on-surface":"#1c1b1b","on-secondary-container":"#626566","on-tertiary":"#ffffff","chart-other":"#a3a3a3","muted":"#9ca3af","error":"#dc2626","on-error-container":"#93000a","on-tertiary-container":"#868382","sidebar-surface":"#fafafa","surface-bright":"#fdf8f8","error-container":"#ffdad6","primary-fixed":"#e5e2e1","tertiary-fixed":"#e6e2df","outline-variant":"#c4c7c7","primary":"#000000","secondary-fixed":"#e1e3e4","inverse-surface":"#313030","inverse-primary":"#c8c6c5","warning":"#d97706","success":"#16a34a","surface-container":"#f1edec","surface-container-lowest":"#ffffff","tertiary":"#000000","chart-tcp":"#262626","surface-dim":"#ddd9d8","on-tertiary-fixed-variant":"#484645","on-primary":"#ffffff","primary-fixed-dim":"#c8c6c5","background":"#fdf8f8","inverse-on-surface":"#f4f0ef","surface-tint":"#5f5e5e"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin":"1.5rem","gutter":"1rem","space-sm":"0.5rem","space-md":"1rem","space-lg":"1.5rem","space-xs":"0.25rem","space-xl":"2rem"},"fontFamily":{"headline-sm":["Inter"],"nav-link":["Inter"],"table-data":["Inter"],"body-default":["Inter"],"headline-lg":["Inter"],"caption":["Inter"],"kpi-metric":["Inter"],"headline-md":["Inter"]},"fontSize":{"headline-sm":["14px",{"lineHeight":"20px","fontWeight":"500"}],"nav-link":["14px",{"lineHeight":"20px","fontWeight":"500"}],"table-data":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-default":["14px",{"lineHeight":"22px","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"caption":["12px",{"lineHeight":"16px","fontWeight":"400"}],"kpi-metric":["28px",{"lineHeight":"36px","letterSpacing":"-0.025em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"26px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-default text-body-default text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[240px] bg-[#FAF9F7] border-r border-[#E5E0DA] z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-16 px-5 border-b border-[#E5E0DA] flex items-center gap-3"><div class="w-8 h-8 rounded-md bg-[#032430] flex items-center justify-center shrink-0"><svg fill="none" height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="6" fill="#ffffff" r="2.5"></circle><circle cx="19" cy="6" fill="#ffffff" r="2.5"></circle><circle cx="12" cy="18" fill="#ffffff" r="2.5"></circle><circle cx="12" cy="10" fill="#ffffff" r="2"></circle><path d="M6.8 7.2L10.3 9M17.2 7.2L13.7 9M12 12V15.5" stroke="#ffffff" stroke-linecap="round" stroke-width="1.75"></path></svg></div><div class="flex flex-col"><span class="text-[15px] leading-tight font-semibold tracking-tight text-[#032430]">NETFLOW</span><span class="text-[11px] leading-tight font-caption text-[#67645f]">Offline Analyzer</span></div></div><nav class="p-3 space-y-1"><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="overview" href="#"><span class="material-symbols-outlined text-[18px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="traffic-analytics" href="#"><span class="material-symbols-outlined text-[18px]">query_stats</span><span>Traffic Analytics</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="hosts" href="#"><span class="material-symbols-outlined text-[18px]">computer</span><span>Hosts</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="protocols" href="#"><span class="material-symbols-outlined text-[18px]">layers</span><span>Protocols</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="network-topology" href="#"><span class="material-symbols-outlined text-[18px]">hub</span><span>Network Topology</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="flow-explorer" href="#"><span class="material-symbols-outlined text-[18px]">swap_calls</span><span>Flow Explorer</span></a><a aria-current="page" class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] transition-colors bg-[#EFEAE3] text-[#032430] font-semibold" data-path="datasets" href="#"><span class="material-symbols-outlined text-[18px] text-[#032430]">database</span><span>Datasets</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="reports" href="#"><span class="material-symbols-outlined text-[18px]">description</span><span>Reports</span></a><a class="flex items-center gap-3 px-2.5 py-2 rounded-[6px] font-nav-link text-nav-link text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>Settings</span></a></nav></div><div class="p-3 border-t border-[#E5E0DA]"><div class="p-3 rounded-[6px] bg-white border border-[#E5E0DA] flex flex-col gap-2"><div class="flex items-center justify-between"><span class="font-caption text-[11px] font-medium uppercase tracking-wider text-[#67645f]">Workspace</span><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-[#16A34A] inline-block"></span><span class="font-caption text-[11px] font-medium text-[#615e59]">Offline</span></div></div><div class="flex flex-col gap-0.5"><div class="text-[12px] font-medium text-[#1A1C1B] truncate" title="sample_campus_traffic.pcap">sample_campus_traffic.pcap</div><div class="text-[11px] text-[#67645f] flex items-center gap-1"><span class="material-symbols-outlined text-[13px]">school</span><span class="truncate">Computer Networks Lab</span></div></div></div></div></aside><div class="pl-[240px]"><header class="fixed top-0 left-[240px] right-0 h-16 bg-white border-b border-[#E5E0DA] z-40 flex items-center justify-between px-8 select-none"><div class="flex items-center gap-4"><div class="flex items-center gap-1.5 text-nav-link font-nav-link text-[#615e59]"><span class="text-[#67645f]">NETFLOW</span><span class="text-[#C2C7CB]">/</span><span class="text-[#67645f]">Workspace</span><span class="text-[#C2C7CB]">/</span><span class="text-[#1A1C1B] font-medium capitalize">Telemetry Stream</span></div><div class="h-4 w-px bg-[#E5E0DA]"></div><div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-[6px] bg-[#FAF9F7] text-[12px] font-caption text-[#1A1C1B] border border-[#E5E0DA]"><span class="material-symbols-outlined text-[14px] text-[#615e59]">folder_zip</span><span class="font-medium truncate max-w-[190px]">sample_campus_traffic.pcap</span><span class="text-[#67645f]">(PCAP / Offline Analysis)</span></div><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[6px] border border-[#E5E0DA] text-[12px] font-caption text-[#615e59]"><span class="material-symbols-outlined text-[14px]">calendar_today</span><span class="tabular-nums">Oct 24, 2024 · 00:00 - 23:59 UTC</span></div></div><div class="flex items-center gap-3"><div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-[6px] bg-[#FAF9F7] text-[12px] font-caption text-[#1A1C1B] border border-[#E5E0DA]"><span class="w-1.5 h-1.5 rounded-full bg-[#16A34A]"></span><span class="tabular-nums font-medium">1,429,880 Records</span></div><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-2.5 text-[15px] text-[#67645f] pointer-events-none">search</span><input class="h-[32px] w-[180px] pl-8 pr-7 bg-white border border-[#E5E0DA] rounded-[6px] text-[12px] font-caption text-[#1A1C1B] focus:outline-none focus:border-[#032430] placeholder:text-[#67645f] transition-colors" placeholder="Search records..." type="text"><kbd class="absolute right-2 px-1 py-0.2 rounded bg-[#FAF9F7] border border-[#E5E0DA] text-[10px] font-caption text-[#67645f] pointer-events-none tabular-nums">/</kbd></div><a class="h-8 px-2.5 rounded-[6px] border border-[#E5E0DA] flex items-center gap-1.5 text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] font-caption text-[12px] transition-colors" href="#"><span class="material-symbols-outlined text-[15px]">menu_book</span><span>Docs</span></a><button class="h-8 w-8 rounded-[6px] border border-[#E5E0DA] flex items-center justify-center text-[#615e59] hover:bg-[#EFEAE3] hover:text-[#032430] transition-colors" title="Lab Workspace"><span class="material-symbols-outlined text-[16px]">terminal</span></button><div class="w-8 h-8 rounded-full bg-[#032430] flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-white text-[18px]">person</span></div></div></header><main class="w-full pt-16 bg-white p-8"><div class="flex flex-col w-full space-y-6">
+<!-- Header Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-2 border-b border-[#E5E0DA]">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<h1 class="text-[24px] leading-8 font-semibold tracking-[-0.02em] text-[#032430]">Dataset Management</h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#EFEAE3] text-[#032430] border border-[#E5E0DA]">Offline Lab v2.4</span>
+</div>
+<p class="text-[14px] leading-5 text-[#615e59]">Import, validate, and manage offline PCAP captures and NetFlow/IPFIX CSV export records.</p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="h-9 px-3.5 rounded-[6px] border border-[#E5E0DA] bg-[#EFEAE3] text-[#032430] text-[13px] font-medium hover:bg-[#E5E0DA] transition-colors flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-[16px] text-[#032430]">download</span>
+<span>Download Sample CSV</span>
+</button>
+<button class="h-9 px-3.5 rounded-[6px] bg-[#032430] text-white text-[13px] font-medium hover:bg-[#000B12] transition-colors flex items-center gap-2" type="button"><span class="material-symbols-outlined text-[16px]">play_circle</span><span>Load Demo Dataset</span></button>
+</div>
+</div>
+<!-- Drag-and-Drop File Upload Area -->
+<div class="bg-white border border-dashed border-[#E5E0DA] hover:bg-[#FAF9F7] transition-colors rounded-[8px] p-8 text-center flex flex-col items-center justify-center gap-3">
+<div class="w-12 h-12 rounded-[8px] bg-[#EFEAE3] border border-[#E5E0DA] flex items-center justify-center text-[#032430]">
+<svg fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24" width="22">
+<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+<polyline points="17 8 12 3 7 8"></polyline>
+<line x1="12" x2="12" y1="3" y2="15"></line>
+</svg>
+</div>
+<div class="flex flex-col gap-1 max-w-xl">
+<span class="text-[16px] font-medium text-[#032430]">Drag and drop offline PCAP or CSV files here</span>
+<span class="text-[13px] text-[#615e59] leading-relaxed">
+        Supports standard libpcap/pcapng (.pcap, .pcapng) and RFC 3954/5101 NetFlow CSV exports up to 500 MB. File processing strictly executes within local browser memory via WebAssembly.
+      </span>
+</div>
+<div class="flex items-center gap-3 pt-1">
+<label class="cursor-pointer h-9 px-4 rounded-[6px] bg-[#032430] hover:bg-[#000B12] text-white text-[14px] font-medium flex items-center gap-2 transition-colors"><span class="material-symbols-outlined text-[18px]">folder_open</span><span>Browse PCAP/CSV Files</span><input accept=".pcap,.pcapng,.csv" class="hidden" type="file"></label>
+<span class="text-[12px] text-[#67645f] tabular-nums">Max memory allocation: 512 MB</span>
+</div>
+</div>
+<!-- Upload Status & Validation Results Component -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+<!-- Left Card: Pipeline Status -->
+<div class="bg-white border border-[#E5E0DA] rounded-[8px] p-5 flex flex-col justify-between">
+<div class="flex flex-col space-y-4">
+<div class="flex items-center justify-between pb-3 border-b border-[#E5E0DA]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#032430]">fact_check</span>
+<span class="text-[14px] font-medium text-[#032430]">Active Parsing / Validation Pipeline</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[11px] font-medium bg-[#E4EDE6] text-[#365B48] border border-[#BBF7D0]"><span class="w-1.5 h-1.5 rounded-full bg-[#365B48]"></span>Validation Passed</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between text-[13px]">
+<div class="flex items-center gap-2 truncate">
+<span class="material-symbols-outlined text-[16px] text-[#615e59]">draft</span>
+<span class="font-medium text-[#032430] truncate">lab_core_capture_2024.pcap</span>
+<span class="text-[#615e59] tabular-nums">(84.2 MB)</span>
+</div>
+<span class="text-[#032430] font-medium tabular-nums">100%</span>
+</div>
+<div class="w-full bg-[#EFEAE3] h-1.5 rounded-full overflow-hidden">
+<div class="bg-[#367C80] h-full w-full rounded-full transition-all duration-300"></div>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="p-2.5 rounded-[6px] bg-[#FAF9F7] border border-[#E5E0DA] flex flex-col">
+<span class="text-[11px] uppercase tracking-wider text-[#615e59]">Valid Packets</span>
+<span class="text-[16px] font-semibold text-[#032430] tabular-nums mt-0.5">684,200</span>
+</div>
+<div class="p-2.5 rounded-[6px] bg-[#FAF9F7] border border-[#E5E0DA] flex flex-col">
+<span class="text-[11px] uppercase tracking-wider text-[#615e59]">Corrupt Headers</span>
+<span class="text-[16px] font-semibold text-[#16A34A] tabular-nums mt-0.5">0 (0.00%)</span>
+</div>
+<div class="p-2.5 rounded-[6px] bg-[#FAF9F7] border border-[#E5E0DA] flex flex-col">
+<span class="text-[11px] uppercase tracking-wider text-[#615e59]">Integrity State</span>
+<span class="text-[13px] font-medium text-[#032430] truncate mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-[#16A34A]">verified</span>
+<span>SHA-256 OK</span>
+</span>
+</div>
+</div>
+</div>
+<div class="pt-3 mt-3 border-t border-[#E5E0DA] flex items-center justify-between text-[11px] text-[#615e59]">
+<span class="tabular-nums">Hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</span>
+<span class="tabular-nums font-medium text-[#032430]">Parser: libpcap v1.10.4-wasm</span>
+</div>
+</div>
+<!-- Right Card: Spec Compatibility -->
+<div class="bg-white border border-[#E5E0DA] rounded-[8px] p-5 flex flex-col justify-between">
+<div class="flex flex-col space-y-3">
+<div class="flex items-center justify-between pb-3 border-b border-[#E5E0DA]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-[#032430]">tune</span>
+<span class="text-[14px] font-medium text-[#032430]">Dataset Specification &amp; Compatibility</span>
+</div>
+<span class="text-[11px] font-medium text-[#615e59] uppercase tracking-wider">Engine: In-Browser Offline</span>
+</div>
+<div class="space-y-2 text-[13px]">
+<div class="flex items-center justify-between py-1.5 border-b border-[#FAF9F7]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#032430]">check_circle</span>
+<span class="text-[#032430]">PCAP v2.4 / PCAPNG (libpcap format)</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#E4EDE6] text-[#365B48] border border-[#BBF7D0]">Supported</span>
+</div>
+<div class="flex items-center justify-between py-1.5 border-b border-[#FAF9F7]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#032430]">check_circle</span>
+<span class="text-[#032430]">NetFlow v9 / IPFIX Structured CSV</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#E4EDE6] text-[#365B48] border border-[#BBF7D0]">Supported</span>
+</div>
+<div class="flex items-center justify-between py-1.5 border-b border-[#FAF9F7]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#9CA3AF]">cancel</span>
+<span class="text-[#615e59]">sFlow Datagram Streams (.sflow)</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#FAF9F7] text-[#615e59] border border-[#E5E0DA]">Not Supported</span>
+</div>
+<div class="flex items-center justify-between py-1.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#9CA3AF]">block</span>
+<span class="text-[#615e59]">Live Socket Telemetry &amp; Daemon Capture</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[#FEE2E2] text-[#DC2626] border border-[#FECACA]">Offline Only</span>
+</div>
+</div>
+</div>
+<div class="pt-3 mt-3 border-t border-[#E5E0DA] flex items-center justify-between text-[11px] text-[#615e59]">
+<span>Strict zero-telemetry guarantee</span>
+<span class="text-[#032430] font-medium">Compliance: Academic Sandbox</span>
+</div>
+</div>
+</div>
+<!-- Educational Guidance Banner (Empty State & Sandbox Explanation) -->
+<div class="bg-[#FAF9F7] border border-[#E5E0DA] rounded-[8px] p-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-white border border-[#E5E0DA] flex items-center justify-center shrink-0 text-[#032430]">
+<span class="material-symbols-outlined text-[18px]">school</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[13px] font-medium text-[#032430]">New to NETFLOW Analysis?</span>
+<span class="text-[12px] text-[#615e59]">
+          Click "Load Demo Dataset" above to explore pre-compiled university campus traffic patterns without uploading private network captures.
+        </span>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end md:self-auto shrink-0">
+<button class="h-8 px-3 rounded-[6px] bg-white border border-[#E5E0DA] text-[#032430] text-[12px] font-medium hover:bg-[#EFEAE3] transition-colors" type="button">
+        Read Dataset Guide
+      </button>
+</div>
+</div>
+<!-- Dataset History & Repository Table -->
+<div class="bg-white border border-[#E5E0DA] rounded-[8px] flex flex-col overflow-hidden">
+<div class="p-4 border-b border-[#E5E0DA] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div class="flex flex-col">
+<h2 class="text-[18px] leading-6 font-semibold text-[#032430]">Imported Datasets Repository</h2>
+<span class="text-[12px] text-[#615e59]">Available offline datasets currently preserved in browser memory and local persistent storage.</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[12px] text-[#615e59] tabular-nums">4 Datasets (276.1 MB Allocated)</span>
+<button class="h-7 w-7 rounded-[6px] border border-[#E5E0DA] flex items-center justify-center text-[#615e59] hover:bg-[#EFEAE3] transition-colors" title="Refresh local repository" type="button">
+<span class="material-symbols-outlined text-[15px]">refresh</span>
+</button>
+</div>
+</div>
+<!-- Table Container -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse text-[13px]">
+<thead>
+<tr class="bg-[#EFEAE3] border-b border-[#E5E0DA] text-[11px] font-medium text-[#032430] uppercase tracking-wider">
+<th class="py-2.5 px-3 w-10 text-center">Active</th>
+<th class="py-2.5 px-4 font-medium">Dataset Identifier</th>
+<th class="py-2.5 px-3 font-medium">Format</th>
+<th class="py-2.5 px-3 font-medium text-right">Size</th>
+<th class="py-2.5 px-3 font-medium text-right">Records</th>
+<th class="py-2.5 px-3 font-medium">Import Date</th>
+<th class="py-2.5 px-3 font-medium">Time Window</th>
+<th class="py-2.5 px-3 font-medium text-center">Status</th>
+<th class="py-2.5 px-4 font-medium text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#E5E0DA]">
+<!-- Row 1: Active Demo -->
+<tr class="hover:bg-[#F5F2ED] transition-colors">
+<td class="py-3 px-3 text-center">
+<input checked="" class="w-3.5 h-3.5 accent-[#032430] cursor-pointer" name="active_dataset" type="radio">
+</td>
+<td class="py-3 px-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#032430]">database</span>
+<span class="font-medium text-[#032430]">sample_campus_traffic.pcap</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] font-medium bg-[#EFEAE3] text-[#032430] border border-[#E5E0DA]">Demo</span>
+</div>
+</td>
+<td class="py-3 px-3 text-[#615e59]">PCAP (Ethernet/IP)</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430]">148.6 MB</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430] font-medium">1,429,880 flows</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">Oct 24, 2024</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">24 Hours</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#032430] text-white">Active</span>
+</td>
+<td class="py-3 px-4 text-right">
+<div class="inline-flex items-center gap-1 justify-end">
+<button class="h-7 px-2 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#EFEAE3] text-[12px] text-[#032430] transition-colors" type="button">Preview</button>
+<button class="h-7 w-7 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#EFEAE3] text-[#615e59] flex items-center justify-center transition-colors" title="Export" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: University Data Center Demo -->
+<tr class="hover:bg-[#F5F2ED] transition-colors">
+<td class="py-3 px-3 text-center">
+<input class="w-3.5 h-3.5 accent-[#032430] cursor-pointer" name="active_dataset" type="radio">
+</td>
+<td class="py-3 px-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#615e59]">table_chart</span>
+<span class="font-medium text-[#032430]">university_datacenter_sample.csv</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] font-medium bg-[#EFEAE3] text-[#032430] border border-[#E5E0DA]">Demo</span>
+</div>
+</td>
+<td class="py-3 px-3 text-[#615e59]">NetFlow CSV</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430]">42.1 MB</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430] font-medium">412,000 flows</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">Oct 20, 2024</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">12 Hours</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#E4EDE6] text-[#365B48] border border-[#BBF7D0]">Ready</span>
+</td>
+<td class="py-3 px-4 text-right">
+<div class="inline-flex items-center gap-1 justify-end">
+<button class="h-7 px-2 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#032430] hover:text-white text-[12px] text-[#032430] transition-colors" type="button">Switch Active</button>
+<button class="h-7 px-2 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#EFEAE3] text-[12px] text-[#032430] transition-colors" type="button">Preview</button>
+<button class="h-7 w-7 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#EFEAE3] text-[#615e59] flex items-center justify-center transition-colors" title="Export" type="button">
+<span class="material-symbols-outlined text-[14px]">download</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: User Uploaded Lab Core -->
+<tr class="hover:bg-[#F5F2ED] transition-colors">
+<td class="py-3 px-3 text-center">
+<input class="w-3.5 h-3.5 accent-[#032430] cursor-pointer" name="active_dataset" type="radio">
+</td>
+<td class="py-3 px-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#615e59]">draft</span>
+<span class="font-medium text-[#032430]">lab_core_capture_2024.pcap</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] font-medium bg-[#EFEAE3] text-[#032430] border border-[#E5E0DA]">User</span>
+</div>
+</td>
+<td class="py-3 px-3 text-[#615e59]">PCAP</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430]">84.2 MB</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#032430] font-medium">684,200 flows</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">Just now</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">6 Hours</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#E4EDE6] text-[#365B48] border border-[#BBF7D0]">Ready</span>
+</td>
+<td class="py-3 px-4 text-right">
+<div class="inline-flex items-center gap-1 justify-end">
+<button class="h-7 px-2 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#032430] hover:text-white text-[12px] text-[#032430] transition-colors" type="button">Switch Active</button>
+<button class="h-7 px-2 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#EFEAE3] text-[12px] text-[#032430] transition-colors" type="button">Preview</button>
+<button class="h-7 w-7 rounded-[4px] border border-[#E5E0DA] bg-white hover:bg-[#FEE2E2] hover:text-[#DC2626] text-[#615e59] flex items-center justify-center transition-colors" title="Delete" type="button">
+<span class="material-symbols-outlined text-[14px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Corrupted Sample -->
+<tr class="hover:bg-[#F5F2ED] transition-colors bg-[#FEF2F2]/30">
+<td class="py-3 px-3 text-center">
+<input class="w-3.5 h-3.5 accent-[#032430] cursor-not-allowed opacity-40" disabled="" name="active_dataset" type="radio">
+</td>
+<td class="py-3 px-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-[#DC2626]">error_outline</span>
+<span class="font-medium text-[#032430]">corrupted_truncated_sample.pcap</span>
+<span class="px-1.5 py-0.2 rounded text-[10px] font-medium bg-[#EFEAE3] text-[#032430] border border-[#E5E0DA]">User</span>
+</div>
+</td>
+<td class="py-3 px-3 text-[#DC2626]">Invalid Format</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#615e59]">1.2 MB</td>
+<td class="py-3 px-3 text-right tabular-nums text-[#615e59]">0 records</td>
+<td class="py-3 px-3 text-[#615e59] tabular-nums">Oct 22, 2024</td>
+<td class="py-3 px-3 text-[#615e59]">N/A</td>
+<td class="py-3 px-3 text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-[#FEE2E2] text-[#DC2626] border border-[#FECACA]">
+                Truncated Header
+              </span>
+</td>
+<td class="py-3 px-4 text-right">
+<div class="inline-flex items-center gap-1 justify-end">
+<button class="h-7 px-2.5 rounded-[4px] border border-[#FECACA] bg-[#FEE2E2] hover:bg-[#FECACA] text-[12px] text-[#DC2626] font-medium transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[13px]">delete</span>
+<span>Delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Storage Metrics -->
+<div class="p-3 bg-[#FAF9F7] border-t border-[#E5E0DA] flex flex-col sm:flex-row items-center justify-between text-[12px] text-[#615e59] gap-2">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-[#16A34A]"></span>
+<span>IndexedDB Persistence Active</span>
+</span>
+<span class="text-[#E5E0DA]">|</span>
+<span class="tabular-nums">Storage Quota: 276.1 MB / 2,048 MB (13.5%)</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-[12px] text-[#032430] hover:underline font-medium" type="button">Export All Metadata</button>
+<span class="text-[#E5E0DA]">·</span>
+<button class="text-[12px] text-[#DC2626] hover:underline" type="button">Purge Inactive Caches</button>
+</div>
+</div>
+</div>
+<!-- Deletion Confirmation Dialog Preview Banner -->
+<div class="bg-white border border-[#E5E0DA] rounded-[8px] p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded bg-[#FEE2E2] border border-[#FECACA] flex items-center justify-center shrink-0 text-[#DC2626] mt-0.5">
+<span class="material-symbols-outlined text-[18px]">security</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[13px] font-medium text-[#032430]">Client-Side Offline Sandbox</span>
+<span class="text-[12px] text-[#615e59]">
+          All file operations, parsers, and metadata records reside strictly within your browser environment. Deleting or clearing a dataset securely purges cached blobs from local storage without network interaction.
+        </span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded text-[11px] font-medium bg-[#FAF9F7] text-[#615e59] border border-[#E5E0DA]">
+<span class="material-symbols-outlined text-[14px] text-[#16A34A]">lock</span>
+<span>Local Sandbox Secure</span>
+</span>
+</div>
+</div>
+</div></main></div>
+
+
+
+</body></html>
